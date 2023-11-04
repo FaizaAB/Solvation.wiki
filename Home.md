@@ -11,6 +11,29 @@ complexes](https://pubs.rsc.org/en/content/articlelanding/2023/dd/d2dd00107a)
 * [Accurate Prediction of Aqueous Free Solvation Energies Using 3D Atomic 
 Feature-Based Graph Neural Network with Transfer Learning](https://pubs.acs.org/doi/10.1021/acs.jcim.2c00260)
 
+* [Evaluation of Deep Learning Architectures for Aqueous Solubility
+Prediction](https://pubs.acs.org/doi/10.1021/acsomega.2c00642)
+
+* [Accurate predictions of aqueous solubility of drug molecules via the multilevel graph convolutional network (MGCN) and SchNet architectures](https://pubs.rsc.org/en/content/articlelanding/2020/cp/d0cp03596c) 
+
+* [Attention-Based Graph Neural Network for Molecular Solubility 
+Prediction](https://pubs.acs.org/doi/10.1021/acsomega.2c06702)
+
+* [Delfos: deep learning model for prediction of solvation free energies in generic organic solvents](https://pubs.rsc.org/en/content/articlelanding/2019/sc/c9sc02452b#fn1)
+
+* [Prediction of small‑molecule compound solubility in organic solvents by machine 
+learning algorithms](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-021-00575-3)
+
+* [MLSolvA: solvation free energy prediction from pairwise atomistic interactions by machine learning](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-021-00533-z)
+
+* [Machine learning with physicochemical relationships: solubility prediction in organic solvents and water](https://d-nb.info/1223836223/34)
+
+* [Prediction of the solubility of organic compounds in high-temperature water using machine learning](https://www.sciencedirect.com/science/article/abs/pii/S0896844622002169)
+
+* [Multiple machine learning algorithms assisted QSPR models for aqueous
+solubility: Comprehensive assessment with CRITIC-TOPSIS](https://www.sciencedirect.com/science/article/abs/pii/S0048969722065470)
+
+
 
 
 Paper with models and no data:
