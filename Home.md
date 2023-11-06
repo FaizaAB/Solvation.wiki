@@ -36,12 +36,16 @@ solubility: Comprehensive assessment with CRITIC-TOPSIS](https://www.sciencedire
 
 
 
-Paper with models and no data:
-* Who cares!
+models: 
+* [SolvBERT](https://github.com/su-group/SolvBERT)
+* [pharmes](https://pharmes.computpharm.org/calclogs/solubility-index)
+* [mlsolva](https://github.com/ht0620/mlsolva)
+* [Blinded Predictions](https://zenodo.org/records/7130065)
 
-
-Papers with models & data:
-* Add stuff here
+data:
+* [BNNLab: Solubility data](https://github.com/BNNLab/Solubility_data/tree/1.0/Descriptors)
+* [PubChemPy](https://github.com/mcs07/PubChemPy)
+* [mol2vec](https://github.com/samoturk/mol2vec)
 
 Online databases:
 * [NIST Solubility](https://srdata.nist.gov/solubility/)
