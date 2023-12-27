@@ -55,6 +55,7 @@ Online databases:
 * [NIST Solubility](https://srdata.nist.gov/solubility/)
 * [IUPAC SOLUBILITY DATA SERIES](https://iupac.org/what-we-do/databases/solubility-data-series/)
 * [AqSolDB, a curated reference set of aqueous solubility and 2D descriptors for a diverse set of compounds](https://www.nature.com/articles/s41597-019-0151-1)
+* [data from aqsoldb](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/OVHAW8)
 * [Minnesota Solvation Database](https://comp.chem.umn.edu/mnsol/)
 * [Open Notebook Science Challenge Solubility Dataset](https://figshare.com/articles/dataset/Open_Notebook_Science_Challenge_Solubility_Dataset/1514952)
 * [Handbook of Aqueous Solubility Data](https://www.taylorfrancis.com/chapters/mono/10.1201/EBK1439802458-5/solubility-data-samuel-yalkowsky-yan-parijat-jain?context=ubx&refId=ef6dfcb3-0c49-42d5-a8a9-7a6cf55e43df)
