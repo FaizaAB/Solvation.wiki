@@ -37,6 +37,7 @@ solubility: Comprehensive assessment with CRITIC-TOPSIS](https://www.sciencedire
 Models (Can use): 
 * [AquaPred](https://github.com/waqarahmadm019/AquaPred)
 * [solvation_energy_prediction](https://github.com/whoyouwith91/solvation_energy_prediction)
+* [solubility-prediction-paper](https://github.com/pnnl/solubility-prediction-paper)
 
 Models (Looking into): 
 * [SolvBERT](https://github.com/su-group/SolvBERT)
@@ -44,7 +45,6 @@ Models (Looking into):
 * [mlsolva](https://github.com/ht0620/mlsolva)
 * [Blinded Predictions](https://zenodo.org/records/7130065)
 * [Deep Learning Meets Chemistry](https://yzhang.hpc.nyu.edu/IMA/)
-* [solubility-prediction-paper](https://github.com/pnnl/solubility-prediction-paper)
 
 Data:
 * [BNNLab: Solubility data](https://github.com/BNNLab/Solubility_data/tree/1.0/Descriptors)
