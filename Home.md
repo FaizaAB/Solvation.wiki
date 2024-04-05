@@ -48,9 +48,6 @@ Data:
 * [BNNLab: Solubility data](https://github.com/BNNLab/Solubility_data/tree/1.0/Descriptors)
 * [Deep Learning Meets Chemistry](https://yzhang.hpc.nyu.edu/IMA/)
 
-Extras:
-* [PubChemPy](https://github.com/mcs07/PubChemPy)
-* [mol2vec](https://github.com/samoturk/mol2vec)
 
 Online databases:
 * [NIST Solubility](https://srdata.nist.gov/solubility/)
