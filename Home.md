@@ -34,17 +34,15 @@ learning algorithms](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-
 solubility: Comprehensive assessment with CRITIC-TOPSIS](https://www.sciencedirect.com/science/article/abs/pii/S0048969722065470)
 
 
-Models (Can use): 
-* [AquaPred](https://github.com/waqarahmadm019/AquaPred)
-* [solvation_energy_prediction](https://github.com/whoyouwith91/solvation_energy_prediction)
-* [solubility-prediction-paper](https://github.com/pnnl/solubility-prediction-paper)
+Models (Solubility Prediction): 
+* [AquaPred](https://github.com/waqarahmadm019/AquaPred) (GNN)
+* [solubility-prediction-paper](https://github.com/pnnl/solubility-prediction-paper) (GNN, MDM, SCH, SMI)
 
-Models (Looking into): 
+Models (Solvation Energy Prediction): 
 * [SolvBERT](https://github.com/su-group/SolvBERT)
-* [pharmes](https://pharmes.computpharm.org/calclogs/solubility-index)
 * [mlsolva](https://github.com/ht0620/mlsolva)
-* [Blinded Predictions](https://zenodo.org/records/7130065)
-* [Deep Learning Meets Chemistry](https://yzhang.hpc.nyu.edu/IMA/)
+* [solvation_energy_prediction](https://github.com/whoyouwith91/solvation_energy_prediction)
+
 
 Data:
 * [BNNLab: Solubility data](https://github.com/BNNLab/Solubility_data/tree/1.0/Descriptors)
